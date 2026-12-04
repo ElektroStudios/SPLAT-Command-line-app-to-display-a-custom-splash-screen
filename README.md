@@ -168,6 +168,7 @@ This work is distributed for educational purposes and without any profit motive.
 This work relies on the following technologies, libraries or resources: 
 
  - [.NET Framework](https://dotnet.microsoft.com/en-us/download/dotnet-framework)
+ - [Mike Swanson](http://blogs.msdn.com/mswanson/archive/2005/07/07/436618.aspx) — original C# AlphaWindow example, adapted for the `AlphaBlendedForm` implementation. See also the [UpdateLayeredWindow reference on PInvoke.net](https://pinvoke.net/default.aspx/user32/UpdateLayeredWindow.html).
 
 ## ⚠️ Disclaimer
 
